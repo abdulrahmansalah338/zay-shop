@@ -1,0 +1,30 @@
+.subscribe-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* تأثير خط بيعدي */
+.subscribe-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: 0.5s;
+}
+
+.subscribe-btn:hover::before {
+  left: 100%;
+}
+
+/* حركة خفيفة */
+.subscribe-btn:hover {
+  transform: translateY(-2px);
+}
+
+.subscribe-btn:active {
+  transform: translateY(1px);
+}
